@@ -1,0 +1,120 @@
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Poppins:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  font-family: 'Poppins', sans-serif;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Orbitron', monospace;
+}
+
+.neon-glow {
+  text-shadow: 0 0 20px rgba(59, 130, 246, 0.5),
+               0 0 40px rgba(59, 130, 246, 0.3),
+               0 0 80px rgba(59, 130, 246, 0.2);
+}
+
+.neon-border {
+  box-shadow: 0 0 20px rgba(147, 51, 234, 0.2),
+              0 0 40px rgba(147, 51, 234, 0.1);
+}
+
+.neon-border:hover {
+  box-shadow: 0 0 30px rgba(147, 51, 234, 0.4),
+              0 0 60px rgba(147, 51, 234, 0.2);
+}
+
+.neon-border-active {
+  box-shadow: 0 0 30px rgba(6, 182, 212, 0.5),
+              0 0 60px rgba(6, 182, 212, 0.3),
+              inset 0 0 20px rgba(6, 182, 212, 0.1);
+  animation: pulse-border 2s infinite;
+}
+
+.neon-border-success {
+  box-shadow: 0 0 30px rgba(34, 197, 94, 0.4),
+              0 0 60px rgba(34, 197, 94, 0.2);
+}
+
+.neon-card {
+  box-shadow: 0 0 30px rgba(34, 197, 94, 0.2),
+              0 0 60px rgba(34, 197, 94, 0.1);
+}
+
+.convert-button {
+  background: linear-gradient(135deg, #06b6d4 0%, #8b5cf6 100%);
+  color: white;
+  transform: scale(1);
+  box-shadow: 0 0 30px rgba(6, 182, 212, 0.3);
+}
+
+.convert-button:hover:not(:disabled) {
+  transform: scale(1.05);
+  box-shadow: 0 0 50px rgba(6, 182, 212, 0.5),
+              0 0 100px rgba(139, 92, 246, 0.3);
+}
+
+.download-button {
+  background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+  color: white;
+  transform: scale(1);
+  box-shadow: 0 0 30px rgba(16, 185, 129, 0.3);
+}
+
+.download-button:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 50px rgba(16, 185, 129, 0.5);
+}
+
+@keyframes pulse-border {
+  0%, 100% {
+    box-shadow: 0 0 30px rgba(6, 182, 212, 0.5),
+                0 0 60px rgba(6, 182, 212, 0.3),
+                inset 0 0 20px rgba(6, 182, 212, 0.1);
+  }
+  50% {
+    box-shadow: 0 0 40px rgba(6, 182, 212, 0.7),
+                0 0 80px rgba(6, 182, 212, 0.4),
+                inset 0 0 30px rgba(6, 182, 212, 0.15);
+  }
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .neon-glow {
+    text-shadow: 0 0 10px rgba(59, 130, 246, 0.5),
+                 0 0 20px rgba(59, 130, 246, 0.3);
+  }
+  
+  .neon-border-active {
+    box-shadow: 0 0 15px rgba(6, 182, 212, 0.5),
+                0 0 30px rgba(6, 182, 212, 0.3);
+  }
+}
+
+/* Smooth transitions for all interactive elements */
+* {
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Improved scrollbar styling */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #1a1a1a;
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(135deg, #06b6d4, #8b5cf6);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(135deg, #0891b2, #7c3aed);
+}
